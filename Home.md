@@ -1,0 +1,1 @@
+![DiscordLink Logo](https://github.com/Spoffy/EcoDiscordPlugin/blob/master/images/DiscordLinkLogo_Nameless.png)
